@@ -1,3 +1,3 @@
 # My-Project
 
-## https://github.com/Ebrahim-Ali-Dev/My-Project.git
+## https://github.com/Ebrahim-Ali-Dev/My-Project
